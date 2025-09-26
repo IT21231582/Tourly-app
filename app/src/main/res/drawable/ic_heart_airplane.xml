@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Heart shape -->
+    <path
+        android:fillColor="@color/heart_red"
+        android:pathData="M60,100 C60,100 20,70 20,45 C20,30 30,20 45,20 C50,20 55,22 60,25 C65,22 70,20 75,20 C90,20 100,30 100,45 C100,70 60,100 60,100 Z" />
+    
+    <!-- Airplane silhouette -->
+    <path
+        android:fillColor="@color/airplane_green"
+        android:pathData="M45,50 L55,45 L60,50 L55,55 L45,50 Z M50,50 L55,48 L58,50 L55,52 L50,50 Z" />
+    
+    <!-- Swoosh/curve behind airplane -->
+    <path
+        android:fillColor="@color/swoosh_teal"
+        android:pathData="M35,55 Q45,50 55,55 Q45,60 35,55 Z"
+        android:fillAlpha="0.6" />
+</vector>
+

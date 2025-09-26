@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tourly</string>
+    <string name="add_review">Add Review</string>
+    <string name="call_now">Call Now</string>
+    <string name="doctor_info_title">Doctor Info</string>
+    <string name="doctor_name">Dr. Janath Liyanage</string>
+    <string name="doctor_spec">Dermato-Genetics</string>
+    <string name="doctor_profile_label">Profile</string>
+    <string name="doctor_profile_text">Dr. Janath Liyanage is a visionary medical professional with a passion for integrating cutting-edge technology into patient care. With a background in Internal Medicine and a keen interest in digital health, Dr. Liyanage co-founded Aura Health to address the gap between patient data and proactive wellness management.</string>
+    <string name="doctor_ach_label">Key Achievements</string>
+    <string name="doctor_ach_text">Authored the white paper, "The Digital Doctor: A New Paradigm for Personal Health."&#10;&#10;Holds a medical degree from a prestigious university (fictional) and has conducted extensive research on the impact of lifestyle on chronic disease progression.</string>
+    
+    <!-- Hospital strings -->
+    <string name="hospitals_title">Hospitals</string>
+    <string name="call">Call</string>
+    
+    <!-- Hospital names/locations -->
+    <string name="h_asiri">Asiri hospital</string>
+    <string name="h_asiri_loc">Galle</string>
+    <string name="h_imc">International Medical Center</string>
+    <string name="h_imc_loc">Unawatuna</string>
+    <string name="h_lanka">Lanka Hospitals Medical Center</string>
+    <string name="h_lanka_loc">Galle</string>
+</resources>
