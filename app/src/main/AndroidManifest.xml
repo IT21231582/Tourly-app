@@ -11,66 +11,45 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Tourly">
+
+        <!-- Launcher / splash -->
         <activity
-            android:name=".WelcomeActivity"
-            android:exported="true">
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Tourly.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".LoginActivity"
-            android:exported="false" />
-        <activity
-            android:name=".SignUpActivity"
-            android:exported="false" />
-        <activity
-            android:name=".SetPasswordActivity"
-            android:exported="false" />
-        <activity
-            android:name=".HomeActivity"
-            android:exported="false" />
-        <activity
-            android:name=".DoctorActivity"
-            android:exported="false" />
-        <activity
-            android:name=".SosActivity"
-            android:exported="false" />
-        <activity
-            android:name=".HospitalActivity"
-            android:exported="false" />
-        <activity
-            android:name=".MessagesActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ProfileActivity"
-            android:exported="false" />
-        <activity
-            android:name=".SettingsActivity"
-            android:exported="false" />
-        <activity
-            android:name=".MainActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.doctors.DoctorsActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.doctors.detail.DoctorInfoActivity"
-            android:exported="false" />
+
+        <!-- App screens (no intent-filters, exported not required but harmless) -->
+        <activity android:name=".WelcomeActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".SignUpActivity" android:exported="false" />
+        <activity android:name=".SetPasswordActivity" android:exported="false" />
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".DoctorActivity" android:exported="false" />
+        <activity android:name=".ui.sos.SosActivity" android:exported="false" />
+        <activity android:name=".HospitalActivity" android:exported="false" />
+        <activity android:name=".MessagesActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".ui.doctors.DoctorsActivity" android:exported="false" />
+        <activity android:name=".ui.doctors.detail.DoctorInfoActivity" android:exported="false" />
         <activity
             android:name=".ui.doctors.detail.CallNowActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.doctors.review.ReviewActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.hospitals.HospitalsActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.hospitals.HospitalProfileActivity"
-            android:exported="false" />
-    </application>
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.doctors.review.ReviewActivity" android:exported="false" />
+        <activity android:name=".ui.hospitals.HospitalsActivity" android:exported="false" />
+        <activity android:name=".ui.hospitals.HospitalProfileActivity" android:exported="false" />
 
+        <!-- Settings sub-screens -->
+        <activity android:name=".ui.settings.NotificationSettingActivity" android:exported="false" />
+        <activity android:name=".ui.settings.PasswordManagerActivity" android:exported="false" />
+        <activity android:name=".ui.settings.DeleteAccountActivity" android:exported="false" />
+        <activity android:name=".ui.profile.EditProfileActivity" android:exported="false" />
+    </application>
 </manifest>

@@ -13,3 +13,4 @@ class SosActivity : AppCompatActivity() {
         supportActionBar?.title = getString(R.string.title_sos)
     }
 }
+

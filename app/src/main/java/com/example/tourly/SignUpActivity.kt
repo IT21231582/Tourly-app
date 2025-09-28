@@ -2,41 +2,25 @@ package com.example.tourly
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.Toast
+import android.widget.ImageButton
+import android.widget.TextView
+import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 
 class SignUpActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_signup)
-        
-        setupClickListeners()
-    }
-    
-    private fun setupClickListeners() {
-        // Sign Up Button
-        findViewById<android.widget.Button>(R.id.signUpButton).setOnClickListener {
-            // TODO: Implement actual sign up logic
-            Toast.makeText(this, "Sign up functionality coming soon!", Toast.LENGTH_SHORT).show()
-            // For now, navigate to home screen
-            val intent = Intent(this, HomeActivity::class.java)
-            startActivity(intent)
-            finish()
+
+        findViewById<ImageButton>(R.id.btnBack)?.setOnClickListener {
+            onBackPressedDispatcher.onBackPressed()
         }
-        
-        // Social Sign Up Buttons
-        findViewById<android.widget.Button>(R.id.googleButton).setOnClickListener {
-            Toast.makeText(this, "Google sign up coming soon!", Toast.LENGTH_SHORT).show()
+        findViewById<TextView>(R.id.tvLoginLink)?.setOnClickListener {
+            startActivity(Intent(this, LoginActivity::class.java))
         }
-        
-        findViewById<android.widget.Button>(R.id.facebookButton).setOnClickListener {
-            Toast.makeText(this, "Facebook sign up coming soon!", Toast.LENGTH_SHORT).show()
-        }
-        
-        // Log In Text
-        findViewById<android.widget.TextView>(R.id.logInText).setOnClickListener {
-            val intent = Intent(this, LoginActivity::class.java)
-            startActivity(intent)
+        findViewById<Button>(R.id.btnSignUp)?.setOnClickListener {
+            // TODO: hook real sign-up; for now a simple toast or navigate
+            android.widget.Toast.makeText(this, "Sign up (prototype)", android.widget.Toast.LENGTH_SHORT).show()
         }
     }
 }

@@ -39,3 +39,4 @@ class SetPasswordActivity : AppCompatActivity() {
         }
     }
 }
+

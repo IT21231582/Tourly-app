@@ -2,58 +2,36 @@ package com.example.tourly.ui.doctors
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.EditText
-import android.widget.ImageView
+import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import com.example.tourly.R
 import com.example.tourly.data.DoctorRepository
-import com.example.tourly.models.Doctor
 import com.example.tourly.ui.doctors.detail.DoctorInfoActivity
-import androidx.recyclerview.widget.RecyclerView
+import com.example.tourly.*
 
 class DoctorsActivity : AppCompatActivity() {
-    private lateinit var adapter: DoctorsAdapter
-    private val all = DoctorRepository.all
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_doctors)
 
         val rv = findViewById<RecyclerView>(R.id.rvDoctors)
-        adapter = DoctorsAdapter(all) { openDetail(it) }
         rv.layoutManager = LinearLayoutManager(this)
+        val adapter = DoctorsAdapter(DoctorRepository.all) { d ->
+            startActivity(Intent(this, DoctorInfoActivity::class.java)
+                .putExtra("name", d.name)
+                .putExtra("spec", d.specialty)
+                .putExtra("photo", d.photoRes))
+        }
         rv.adapter = adapter
 
-        val et = findViewById<EditText>(R.id.etSearch)
-        val searchBtn = findViewById<ImageView>(R.id.ivDoSearch)
-        searchBtn.setOnClickListener { filter(et.text.toString()) }
+        findViewById<View?>(R.id.btnBack)?.setOnClickListener { onBackPressedDispatcher.onBackPressed() }
         
-        // Back button
-        findViewById<ImageView>(R.id.btnBack).setOnClickListener {
-            finish()
-        }
-    }
-
-    private fun filter(q: String) {
-        val trimmed = q.trim()
-        if (trimmed.isEmpty()) { 
-            adapter.submit(all)
-            return 
-        }
-        val list = all.filter { d ->
-            d.name.contains(trimmed, true) ||
-            d.specialty.contains(trimmed, true)
-        }
-        adapter.submit(list)
-    }
-
-    private fun openDetail(d: Doctor) {
-        val i = Intent(this, DoctorInfoActivity::class.java)
-            .putExtra("name", d.name)
-            .putExtra("spec", d.specialty)
-            .putExtra("rating", d.rating)
-            .putExtra("photo", d.photoRes)
-        startActivity(i)
+        // bottom bar
+        findViewById<View?>(R.id.navHome)?.setOnClickListener { startActivity(Intent(this, HomeActivity::class.java)) }
+        findViewById<View?>(R.id.navHospital)?.setOnClickListener { startActivity(Intent(this, com.example.tourly.ui.hospitals.HospitalsActivity::class.java)) }
+        findViewById<View?>(R.id.navProfile)?.setOnClickListener { startActivity(Intent(this, ProfileActivity::class.java)) }
+        findViewById<View?>(R.id.navSettings)?.setOnClickListener { startActivity(Intent(this, SettingsActivity::class.java)) }
     }
 }

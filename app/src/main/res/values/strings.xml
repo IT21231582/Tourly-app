@@ -1,25 +1,171 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- App / Brand -->
     <string name="app_name">Tourly</string>
-    <string name="add_review">Add Review</string>
-    <string name="call_now">Call Now</string>
+    <string name="brand_tourly">TOURLY</string>
+    <string name="app_brand">Tourly</string>
+    <string name="app_tagline">Travel Healthy</string>
+    <string name="cd_app_logo">App logo</string>
+
+    <!-- Top-level titles -->
+    <string name="home_title">Home</string>
+    <string name="doctors_title">Doctors</string>
     <string name="doctor_info_title">Doctor Info</string>
-    <string name="doctor_name">Dr. Janath Liyanage</string>
-    <string name="doctor_spec">Dermato-Genetics</string>
-    <string name="doctor_profile_label">Profile</string>
-    <string name="doctor_profile_text">Dr. Janath Liyanage is a visionary medical professional with a passion for integrating cutting-edge technology into patient care. With a background in Internal Medicine and a keen interest in digital health, Dr. Liyanage co-founded Aura Health to address the gap between patient data and proactive wellness management.</string>
-    <string name="doctor_ach_label">Key Achievements</string>
-    <string name="doctor_ach_text">Authored the white paper, "The Digital Doctor: A New Paradigm for Personal Health."&#10;&#10;Holds a medical degree from a prestigious university (fictional) and has conducted extensive research on the impact of lifestyle on chronic disease progression.</string>
-    
-    <!-- Hospital strings -->
     <string name="hospitals_title">Hospitals</string>
+    <string name="hospital_profile_title">Hospital Profile</string>
+    <string name="review_title">Review</string>
+    <string name="my_profile_title">My Profile</string>
+    <string name="settings_title">Settings</string>
+    <string name="edit_profile_title">Profile</string>
+
+    <!-- Profile menu items -->
+    <string name="profile_item">Profile</string>
+    <string name="favorite_item">Favorite</string>
+    <string name="payment_method_item">Payment Method</string>
+    <string name="privacy_policy_item">Privacy Policy</string>
+    <string name="settings_item">Settings</string>
+    <string name="help_item">Help</string>
+    <string name="logout_item">Logout</string>
+
+    <!-- General labels / actions -->
+    <string name="back">Back</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_profile_pic">Profile picture</string>
+    <string name="cd_edit_photo">Edit photo</string>
+    <string name="where_are_you">Where Are You At ?</string>
+    <string name="doctor">Doctor</string>
+    <string name="sos">SOS</string>
+    <string name="sos_title">SOS</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="police">Police</string>
+    <string name="tourist_police">Tourist Police</string>
+    <string name="ad_banner">Ad banner</string>
     <string name="call">Call</string>
-    
-    <!-- Hospital names/locations -->
-    <string name="h_asiri">Asiri hospital</string>
-    <string name="h_asiri_loc">Galle</string>
-    <string name="h_imc">International Medical Center</string>
-    <string name="h_imc_loc">Unawatuna</string>
-    <string name="h_lanka">Lanka Hospitals Medical Center</string>
-    <string name="h_lanka_loc">Galle</string>
+    <string name="add_review">Add Review</string>
+    <string name="done">Done</string>
+    <string name="enter_comment">Enter Your Comment Here…</string>
+
+    <!-- Doctor / Hospital sample data -->
+    <string name="dr_janath">Dr. Janath Liyanage</string>
+    <string name="dr_spec">Dermato-Genetics</string>
+    <string name="asiri_name">Asiri hospital</string>
+    <string name="asiri_loc">Galle</string>
+    <string name="imc_name">International Medical Center</string>
+    <string name="imc_loc">Unawatuna</string>
+    <string name="lanka_name">Lanka Hospitals Medical Center</string>
+    <string name="lanka_loc">Galle</string>
+
+    <!-- Logout dialog -->
+    <string name="logout_title">Logout</string>
+    <string name="logout_message">are you sure you want to log out?</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes_logout">Yes, Logout</string>
+
+    <!-- Edit Profile -->
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email</string>
+    <string name="date_of_birth">Date Of Birth</string>
+    <string name="hint_name">John Doe</string>
+    <string name="hint_dob">DD / MM / YYYY</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+
+    <!-- Settings -->
+    <string name="notification_setting">Notification Setting</string>
+    <string name="password_manager">Password Manager</string>
+    <string name="delete_account">Delete Account</string>
+
+    <!-- Notification Settings screen -->
+    <string name="notification_setting_title">Notification Setting</string>
+    <string name="general_notification">General Notification</string>
+    <string name="sound">Sound</string>
+    <string name="sound_call">Sound Call</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="special_offers">Special Offers</string>
+    <string name="payments">Payments</string>
+    <string name="promo_discount">Promo And Discount</string>
+    <string name="cashback">Cashback</string>
+
+    <!-- Password Manager -->
+    <string name="password_manager_title">Password Manager</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="forgot_password_q">Forgot Password?</string>
+    <string name="change_password">Change Password</string>
+
+    <!-- Hints for Password Manager fields -->
+    <string name="hint_current_pw">Current Password</string>
+    <string name="hint_new_pw">New Password</string>
+    <string name="hint_confirm_pw">Confirm New Password</string>
+
+    <!-- Set Password (create) -->
+    <string name="create_new_password">Create New Password</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <!-- Welcome screen -->
+    <string name="welcome_desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="login">Log In</string>
+    <string name="signup">Sign Up</string>
+
+    <!-- Sign Up -->
+    <string name="signup_title">New Account</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="dob_hint">DD / MM / YYYY</string>
+    <string name="or_sign_up_with">or sign up with</string>
+    <string name="have_account">Already have an account? Log In</string>
+    <string name="login_link">Log in</string>
+    <string name="terms_line1">By continuing, you agree to</string>
+    <string name="terms_line2">Terms of Use and Privacy Policy.</string>
+
+    <!-- Signup hints -->
+    <string name="hint_full_name">John Doe</string>
+    <string name="hint_email">example@example.com</string>
+    <string name="hint_phone">07X XXXXXXX</string>
+    <string name="hint_password_mask">************</string>
+    <string name="hint_password">Password</string>
+
+    <!-- Social (content descriptions / symbols) -->
+    <string name="g_symbol">G</string>
+    <string name="f_symbol">f</string>
+    <string name="cd_signup_google">Sign up with Google</string>
+    <string name="cd_signup_facebook">Sign up with Facebook</string>
+    <string name="cd_google">Google</string>
+    <string name="cd_facebook">Facebook</string>
+
+    <!-- Login -->
+    <string name="login_title">Log In</string>
+    <string name="welcome_subtitle">Welcome</string>
+    <string name="email_or_mobile_label">Email or Mobile Number</string>
+    <string name="email_or_mobile_hint">example@example.com</string>
+    <string name="forgot_password">Forget Password</string>
+    <string name="or_sign_in_with">or sign up with</string>
+    <string name="login_with_google">Login with Google</string>
+    <string name="login_with_facebook">Login with Facebook</string>
+
+    <!-- Links / prompts -->
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+
+    <string name="already_have_account">Already have an account? Log In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_up_link">Sign Up</string>
+    <string name="log_in">Log In</string>
+
+    <!-- Messages / menu titles -->
+    <string name="title_messages">Messages</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Misc placeholders -->
+    <string name="lorem_placeholder">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+
+    <!-- Added values to avoid empty resources -->
+    <string name="title_doctor">Doctor</string>
+    <string name="title_sos">SOS</string>
+
 </resources>

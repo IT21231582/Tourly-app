@@ -13,3 +13,4 @@ class DoctorActivity : AppCompatActivity() {
         supportActionBar?.title = getString(R.string.title_doctor)
     }
 }
+

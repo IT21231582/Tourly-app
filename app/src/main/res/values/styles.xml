@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Tourly.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Use your app's mint; if mintDark doesn't exist, point this to your primary green -->
+        <item name="android:windowBackground">@color/mintDark</item>
+        <item name="android:statusBarColor">@color/mintDark</item>
+        <item name="android:navigationBarColor">@color/mintDark</item>
+    </style>
+</resources>

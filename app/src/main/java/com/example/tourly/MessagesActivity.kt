@@ -13,3 +13,4 @@ class MessagesActivity : AppCompatActivity() {
         supportActionBar?.title = getString(R.string.title_messages)
     }
 }
+

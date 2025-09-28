@@ -1,12 +1,45 @@
 <resources>
-    <color name="background">#FFFFFF</color>
-    <color name="mintLight">#CFE9D8</color>
-    <color name="mintBar">#9DD8B6</color>
-    <color name="mintDark">#67C08F</color>
-    <color name="iconDark">#1C1C1E</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFFFFFFF</color>
     <color name="textPrimary">#111111</color>
-    <color name="textSecondary">#6B6B6B</color>
-    <color name="divider">#E6EFE9</color>
-    <color name="white">#FFFFFF</color>
+    <color name="textSecondary">#666666</color>
+    <color name="iconDark">#111111</color>
+    <color name="mintLight">#BFE7CC</color>
+    <color name="mintDark">#7AC79C</color>
+    <color name="divider">#E5E5E5</color>
     <color name="rose">#FF6B6B</color>
+    <color name="commentBg">#EAF2FF</color>
+    <color name="sosRed">#E53935</color>     <!-- red for labels -->
+    <color name="inputLight">#EAF1FF</color> <!-- light bluish input bg -->
+
+    <!-- Switch colors -->
+    <color name="notifRed">#E74A4A</color>
+    <color name="notifRedTrack">#F5A3A3</color>
+    <color name="notifBlue">#BFC8FF</color>
+    <color name="notifBlueTrack">#DAE0FF</color>
+    <color name="switchOffTrack">#E6E6E6</color>
+    <color name="linkRed">#E74A4A</color>
+
+    <!-- Text contrast -->
+    <color name="textStrong">#111111</color>
+    <color name="hintMedium">#6F6F6F</color>
+
+    <!-- Welcome/surface accents -->
+    <color name="lavenderPill">#DEE6FF</color>
+    <color name="textPrimaryDark">#1A1A1A</color>
+
+    <!-- Brand accents -->
+    <color name="primary_blue">#4E5CF2</color>   <!-- used by blue button bg -->
+    <color name="primary_green">#4CCD72</color>  <!-- app's main button green -->
+    <color name="primary_green_dark">#3ABF68</color> <!-- pressed/disabled tint -->
+
+    <!-- NEW: names referenced by drawables/layouts that were missing -->
+    <color name="lightGray">#F2F2F2</color>
+    <color name="lightGreen">#E6F7EE</color>
+    <color name="input_background">#EAF1FF</color>
+    <color name="divider_gray">#E5E5E5</color>
+    <color name="darkText">#111111</color>
+    <color name="heart_red">#E74A4A</color>
+    <color name="airplane_green">#4CCD72</color>
+    <color name="swoosh_teal">#30C6C6</color>
 </resources>
